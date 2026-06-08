@@ -1,0 +1,18 @@
+1. npm install Vite@latest
+2. npm install react-router-dom
+3. npm install bootstrap
+4. npm install swiper
+5. npm i @reduxjs/toolkit react-redux redux-saga
+6. npm i password-validator
+
+
+redux
+
+1. pehle constant banaya
+2. phir actioncreators banaye
+3. phir saga ke andar service ke andar index.js banaya
+4. phir sagas banaye
+5. phir sagas se rootsaga
+6. phir reducers banane hai
+7. phir rootreducer banane hai
+8. phir store
